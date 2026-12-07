@@ -7,9 +7,6 @@
  DoMapping
 ===========
 
-.. image:: https://img.shields.io/travis/inveniosoftware/domapping.svg
-        :target: https://travis-ci.org/inveniosoftware/domapping
-
 .. image:: https://img.shields.io/coveralls/inveniosoftware/domapping.svg
         :target: https://coveralls.io/r/inveniosoftware/domapping
 
